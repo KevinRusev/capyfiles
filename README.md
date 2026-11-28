@@ -10,6 +10,8 @@
 [![Status](https://img.shields.io/badge/Status-In_Production-3fb950?style=for-the-badge)](https://capyfiles.com)
 [![License](https://img.shields.io/badge/License-Proprietary-d73a49?style=for-the-badge)](LICENSE)
 
+**[Benchmarks](https://capyfiles.com/benchmarks#bench-versus): the same files through Capy Files, Smallpdf, iLovePDF and BentoPDF, size and similarity, losses included.**
+
 </div>
 
 ---
