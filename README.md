@@ -4,7 +4,7 @@
 
 # Capy Files
 
-**61 file and AI tools that run in your browser. Your files never leave your device.**
+**67 file and AI tools that run in your browser. Your files never leave your device.**
 
 [![Live](https://img.shields.io/badge/Live_at-capyfiles.com-1d64c8?style=for-the-badge)](https://capyfiles.com)
 [![Status](https://img.shields.io/badge/Status-In_Production-3fb950?style=for-the-badge)](https://capyfiles.com)
@@ -15,8 +15,7 @@
 ---
 
 > **Note on source code.** Capy Files is a commercial product by **Devinfi OOD**. The source is private; this repository is a
-> public case study of what was built and how. Code walkthrough available to recruiters on request:
-> kevinrusev1@gmail.com or [LinkedIn](https://www.linkedin.com/in/kevin-rusev).
+> public case study of what was built and how. Questions or feedback: hello@capyfiles.com.
 
 ---
 
@@ -50,7 +49,7 @@ with WebAssembly, WebCodecs and on-device AI models:
     </td>
     <td align="center" width="50%">
       <img src="screenshots/desktop/02-pdf-tools.png" alt="PDF tools" /><br/>
-      <sub><b>Tool catalogue: 26 PDF tools</b></sub>
+      <sub><b>Tool catalogue: 32 PDF tools</b></sub>
     </td>
   </tr>
   <tr>
@@ -93,12 +92,12 @@ with WebAssembly, WebCodecs and on-device AI models:
 
 ## Tools
 
-61 released tools in seven categories (counted from the production tool registry):
+67 released tools in seven categories (counted from the production tool registry):
 
 | Category | Tools | Examples |
 | --- | ---: | --- |
-| PDF | 26 | Compress, merge, split, organise, edit, sign, redact, compare, protect / unlock, PDF/A, scan to PDF |
-| Images | 11 | Compress, convert, HEIC to JPG, resize, crop, remove metadata, image to SVG, photo editor, face blur |
+| PDF | 32 | Compress, merge, split, organise, edit, sign, redact, compare, protect / unlock, PDF/A, scan to PDF |
+| Images | 12 | Compress, convert, HEIC to JPG, resize, crop, remove metadata, image to SVG, photo editor, face blur |
 | Video | 7 | Compress, convert, trim, video to GIF, extract audio, mute, screen recorder |
 | Audio | 4 | Compress, convert, trim, voice recorder |
 | AI | 5 | Background removal, 4× upscaling, OCR, transcription, hide personal details before pasting text into an AI chat |
