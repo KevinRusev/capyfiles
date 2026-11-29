@@ -34,7 +34,8 @@ with WebAssembly, WebCodecs and on-device AI models:
 - **No waiting on a server.** No upload or download time and no queue.
 - **Works offline.** It installs as a PWA; after one visit the whole app, including its engines, works without a
   connection. (AI models download once, the first time an AI tool is used.)
-- **No ads and no third-party trackers or analytics scripts.** Usage is counted as cookieless totals on Capy Files' own
+- **No third-party scripts on tool pages.** Pages where you work with files load code from capyfiles.com only; other
+  pages load Google's ad tag only after you click Allow. Usage is counted as cookieless totals on Capy Files' own
   server (which tools are opened and finished, and which channel a visit came from), never anything about the files.
 - **Free, with an optional Pro.** Every free tool needs no account and adds no watermark. Pro (weekly, monthly, yearly
   or a capped lifetime launch deal) unlocks the best AI quality, big batches, the PDF editor and Workflows.
